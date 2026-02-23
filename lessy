@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <h1 style="text-align: center;font-family: verdana;background-color: orangered;color: rgb(188, 0, 0);">BURGER QUEEN</h1>
+    <title>Document</title>
+    <link rel="stylesheet" href="stytle.css">
+</head>
+<body>
+<table>
+    <tr>
+        <th style="background-color: beige;"><img width="250px" height="500px" src="img/Plant-Based Whopper.webp" alt="">
+        <p>Plant-Based Whopper ₱75.00</p></th>
+        <th style="background-color: beige;"><img width="250px" height="500px" src="img/Angriest_Whopper.webp" alt="">
+        <p>Angriest Whopper ₱85.00</p></th>
+        <th style="background-color: beige;"><img width="250px" height="500px" src="img/Angriest_4-Cheese_Whopper.webp" alt="">
+        <p>Angriest 4-Cheese Whopper ₱95.00</p></th>
+        <th><img width="250px" height="500px" src="img/Angriest_X-tra_Long_Chicken.webp" alt="">
+        <p>Angriest X-tra Long Chicken ₱105.00</p></th>
+        <th><img width="250px" height="450px" src="img/Angry Dip.webp" alt="">
+        <p>Angry Dip ₱25.00</p></th>
+    </tr>
+    <hr color="orangered" size="5px">
+    <tr>
+        <th><img width="250px" height="500px" src="img/Waffles with Nutella Combo.webp" alt="">
+        <p>Waffles with Nutella Combo ₱125.00</p></th>
+        <th><img width="250px" height="500px" src="img/Waffles with Nutella ALC.webp" alt="">
+        <p>Waffles with Nutella ALC ₱135.00</p></th>
+        <th><img width="250px" height="500px" src="img/Hash_Bites_P45.webp" alt="">
+        <p>Hash Bites P45 ₱85.00</p></th>
+        <th><img width="250px" height="500px" src="img/2pc. Waffles & Chicken Solo.webp" alt="">
+        <p>2pc. Waffles & Chicken Solo ₱145.00</p></th>
+        <th><img width="250px" height="500px" src="img/Waffle w Egg.webp" alt="">
+        <p>Waffle w Egg ₱75.00</p></th>
+    </tr>
+    <tr>
+        <th><img width="250px" height="500px" src="img/Iced_Mocha_Coffee,_Affogato-style_Large.webp" alt="">
+        <p>Iced Mocha Coffee, Affogato-style Large ₱125.00</p></th>
+        <th><img width="250px" height="500px" src="img/Iced_Mocha_Coffee,_Large.webp" alt="">
+        <p>Iced Mocha Coffee, Large ₱115.00</p></th>
+        <th><img width="250px" height="500px" src="img/Iced_Sweet_Black_Coffee,_Affogato-style_Large.webp" alt="">
+        <p>Iced Sweet Black Coffee, Affogato-style Large ₱115.00</p></th>
+        <th><img width="250px" height="500px" src="img/Iced_Sweet_Black_Coffee,_Large.webp" alt="">
+        <p>Iced Sweet Black Coffee, Large ₱105.00</p></th>
+        <th><img width="250px" height="500px" src="img/Iced_Vanilla_Coffee,_Affogato-style_Large.webp" alt="">
+        <p>Iced Vanilla Coffee, Affogato-style Large ₱125.00</p></th>
+    </tr>
+</table>
+
+
+</body>
+
+</html>
